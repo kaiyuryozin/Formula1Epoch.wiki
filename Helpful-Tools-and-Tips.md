@@ -2,6 +2,10 @@
 
 * [Python Ctrl+C Exit Handler](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Helpful-Tools-and-Tips#python-ctrlc-exit-handler)  
 * [C++ Ctrl+C Exit Handler](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Helpful-Tools-and-Tips#c-ctrlc-exit-handler) 
+
+
+## [Python Ctrl+C Exit Handler](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Helpful-Tools-and-Tips#python-ctrlc-exit-handler)  
+
 ctrl + cを使用して永遠のループを終了するには
 ```
 // Imports required
@@ -18,7 +22,7 @@ signal.signal(signal.SIGINT, ctrlc_exit)
 // Forever loop goes here
 ```
 
-## [Python Ctrl+C Exit Handler](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Helpful-Tools-and-Tips#python-ctrlc-exit-handler)  
+
 ## [C++ Ctrl+C Exit Handler](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Helpful-Tools-and-Tips#c-ctrlc-exit-handler)  
 
 ctrl + cを使用して永遠のループを終了するには
