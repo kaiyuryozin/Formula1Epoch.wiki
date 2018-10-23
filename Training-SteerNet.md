@@ -6,7 +6,7 @@ binTrain Branch、または適切なファイルを持っているGPUサーバ�
 これらのファイルを直接binTrainブランチに移動します。 次に、以下のようにファイルを変更して、データセットを使用することができます。  
 
 1. [Training file structure](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Training-SteerNet#training-file-structure)  
-   1. [Post-training]()  
+   1. [Post-training](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Training-SteerNet#post-training)  
    1. [Training for the first time]()  
    1. [Second collection of data and training concatNet]()  
    1. [Running all the training files]()  
