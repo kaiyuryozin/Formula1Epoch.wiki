@@ -15,8 +15,7 @@
 
 ## [Keras](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#keras)  
 
-Keras is a user-friendly API and framework we found that's built on top of Google's Tensorflow, or alternatively the Theano library. We found that it's really easy to create networks, debug them, and deploy them at quite a high level. Transfer learning is also made easy by the ability to save and load pre-trained 'h5' models. We found that at a lower level, however, and especially for advanced programmers, Tensorflow might be better for fine-tuning.
-
+Kerasは、ユーザーフレンドリーなAPIとフレームワークであり、GoogleのTensorflow、あるいはTheanoライブラリの上に構築されています。 私たちは、ネットワークを作り、デバッグし、それらを非常に高いレベルで展開するのは本当に簡単だと分かりました。 トランスファーラーニングは、事前にトレーニングされた「h5」モデルを保存して読み込む機能によっても簡単に行えます。 しかし、低レベルで、特に上級プログラマにとって、Tensorflowは微調整の方が良いかもしれません。
 
 　[Changing Keras Backend](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#changing-keras-backend)  
 [Installation + Dependencies](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#installation--dependencies)  
