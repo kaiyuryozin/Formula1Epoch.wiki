@@ -25,7 +25,17 @@
   ## [Step Two: Change the driving mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-two-change-the-driving-mode)  
   ## [Step Three: Restart your Jetson](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-three-restart-your-jetson)  
   ## [Step Four: Connect on your controller](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-four-connect-on-your-controller)  
+
 # [Autonomous mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#data-collection-mode)  
+
+車の設定（「設定」を参照）
+
+CDをFormula1EpochのFormula1Epochディレクトリにコピーします。
+
+コマンド./runautoを実行します。 移動を開始するまでに最大2分かかることがあります。 エラー** **が表示され、それらは問題ありません。 数分間何も起こらない場合は、「トラブルシューティング」を参照してください。
+
+車の動きが始まると、すべての電線を外して地面に置き、自律走行するのを見てください。 デフォルトのパスは "left left right right"などですが、drive.pyを編集することによって変更することができます。 drive.pyの編集の詳細については、「ナビゲーション」ページを参照してください。
+
 # [Data collection mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#data-collection-mode)  
 
 車の設定（「Configuration:設定」を参照）
