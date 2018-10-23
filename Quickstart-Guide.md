@@ -72,3 +72,11 @@ CDをFormula1EpochのFormula1Epochディレクトリにコピーします。
 Lidarのデータは "lidar.txt"のフォルダ "lidar"にあります。
 
 # [Troubleshooting](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#troubleshooting)  
+
+あなたの車が走らない場合、それを修正しようとすることができるいくつかのことがあります：
+
+VESCを充電する。 VESCの充電量が一定の電圧を下回ると、車は走行しません。
+
+racecarターミナルのエラーを確認してください。 「/dev/input/js0を開けませんでした」というエラーが最初の白いテキストと混じって表示される場合は、コントローラを接続していません。 「configuration:構成」のステップ4を参照してください。
+
+再設定してください。 「configuration:構成」を参照してください。
