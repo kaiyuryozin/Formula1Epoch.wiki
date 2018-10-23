@@ -39,8 +39,7 @@ Pythonで作成したカスタムの再帰的なバックトラックを使っ�
 ## 開始する
 
 * Dusty-NV、jetson-inference、2日間のデモ、作成する可能性のあるモデルの展開をご覧ください。  
-[kaiyuryozin/jetson-inference](https://github.com/kaiyuryozin/jetson-inference/wiki)   
-[https://github.com/dusty-nv/jetson-inference](https://github.com/dusty-nv/jetson-inference)  
+[kaiyuryozin/jetson-inference](https://github.com/kaiyuryozin/jetson-inference/wiki)　　[https://github.com/dusty-nv/jetson-inference](https://github.com/dusty-nv/jetson-inference)  
 
 * DonkeyCarのKerasとSteerNetの使い方をチェックしてください。  
 [https://github.com/fchollet/keras](https://github.com/fchollet/keras)   
