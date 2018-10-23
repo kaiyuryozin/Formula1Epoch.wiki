@@ -47,7 +47,13 @@ Keras設定ファイルは、$ HOME / .keras / keras.jsonにあります。 注�
 このチュートリアルに従うことをお勧めします：[https://syed-ahmed.gitbooks.io/nvidia-jetson-tx2-recipes/content/first-question.html](https://syed-ahmed.gitbooks.io/nvidia-jetson-tx2-recipes/content/first-question.html)、TX1については：[https://github.com/jetsonhacks/installTensorFlowTX1installTensorFlowTX1](https://github.com/jetsonhacks/installTensorFlowTX1installTensorFlowTX1)。 あらかじめJetsonをどのように設定したかによっては時々起こるランダムなバグがたくさんあります。 通常、これらはシンボリックリンクの欠落や、Jetson内の適切なルートディレクトリからのファイルの欠落に関連しています。 これがうまくいかなければ、Theanoは常に素晴らしい選択肢です！ 実際、EpochはTensorflowインストール内のバグのためにTheanoバックエンドを使用しています。
 
 [Our Network in Keras](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#our-network-in-keras)  
+
+私たちのネットワークは、DonkeyCar DIY racecarモデルのステアリングオートパイロットチュートリアルからインスピレーションを受けています。 彼らは単純な畳み込みニューラルネットワークを構築し、私たちは自分たちの仕事のためにインスピレーションを得ました。 私たちは、私たち自身の仕事のためにそれの背後にあるコンセプトを大きく変え、最終的なネットワークを作り出すために異なる出力を持つ異なるレイヤーを追加しました。 trainNewブランチでは、私たちが作成しテストしたすべてのネットワークを見つけることができます。
+
 [SteerNet](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#steernet)  
+
+SteerNetは、単純な畳み込みニューラルネットワーク、つまり画像データを取り込むCNNと、LiDARデータを取り込む簡単で完全に接続されたネットワークのコンパイルです。 サブネットワークは、サブネットワークの出力で構成される一種の「コンパイルネットワーク」を使用して連結されています。 この連結の出力は、-1から1のジョイスティックターン値です。
+
 　[The Image Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-image-subnetwork)  
 　[The LiDAR Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-lidar-subnetwork)  
 　[Concatenation](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#concatenation)  
