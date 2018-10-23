@@ -29,6 +29,9 @@ SteerNetは、画像データを評価するためのものとLIDARデータを�
 メモこのプロジェクトを実行する前に、システム要件の依存関係を参照してください。 注意
 
 ## [PeopleNet Demo (+ Realtime)](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Demos#peoplenet-demo--realtime)  
+
+PeopleNetはJetsonInferenceのDetectNetスクリプトを使用しており、PeopleNetはGoogleNetの上で人と人の両方のセグメントを検出し、それらの周りにバウンディングボックスを作成しています。 Formula1Epoch /jetson-inference/build/aarch64/bin内で`./detectnet-camera`を使用してカメラをリアルタイムでテストするか、`./detectnet-console`を使用してdemo.jpgの場所にある単一の画像に対して簡単にテストできます。
+
 ### 　[Compilation of PeopleNet](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Demos#compilation-of-peoplenet)  
 ### 　[PeopleNet C++ File Contents](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Demos#peoplenet-c-file-contents)  
 ### 　[Python PeopleNet Helper Files](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Demos#python-peoplenet-helper-files)  
