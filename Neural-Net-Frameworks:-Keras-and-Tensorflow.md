@@ -43,6 +43,9 @@ Keras設定ファイルは、$ HOME / .keras / keras.jsonにあります。 注�
 フラグを間違って呼び出さない限り、Theanoはエラーを起こすべきではありません。 「このバージョンのcudaは非難されていますが、それに注意を払わない」という警告が表示されます。
 
 　[Installation of Tensorflow](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#installation-of-tensorflow)  
+
+このチュートリアルに従うことをお勧めします：[https://syed-ahmed.gitbooks.io/nvidia-jetson-tx2-recipes/content/first-question.html](https://syed-ahmed.gitbooks.io/nvidia-jetson-tx2-recipes/content/first-question.html)、TX1については：[https://github.com/jetsonhacks/installTensorFlowTX1installTensorFlowTX1](https://github.com/jetsonhacks/installTensorFlowTX1installTensorFlowTX1)。 あらかじめJetsonをどのように設定したかによっては時々起こるランダムなバグがたくさんあります。 通常、これらはシンボリックリンクの欠落や、Jetson内の適切なルートディレクトリからのファイルの欠落に関連しています。 これがうまくいかなければ、Theanoは常に素晴らしい選択肢です！ 実際、EpochはTensorflowインストール内のバグのためにTheanoバックエンドを使用しています。
+
 [Our Network in Keras](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#our-network-in-keras)  
 [SteerNet](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#steernet)  
 　[The Image Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-image-subnetwork)  
