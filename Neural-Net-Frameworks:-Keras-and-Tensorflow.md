@@ -55,7 +55,21 @@ Keras設定ファイルは、$ HOME / .keras / keras.jsonにあります。 注�
 SteerNetは、単純な畳み込みニューラルネットワーク、つまり画像データを取り込むCNNと、LiDARデータを取り込む簡単で完全に接続されたネットワークのコンパイルです。 サブネットワークは、サブネットワークの出力で構成される一種の「コンパイルネットワーク」を使用して連結されています。 この連結の出力は、-1から1のジョイスティックターン値です。
 
 　[The Image Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-image-subnetwork)  
-　[The LiDAR Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-lidar-subnetwork)  
+
+我々は6層、レイヤー当たり64カーネル、RACECARの-1と1の間の回転値に対応する正接逆層出力ニューロンと完全に接続された稠密層を持つCNNを使用しました。 関連するジョイスティックの値で約20000枚の画像を使用して訓練し、最終的なニューラルネットワークを得るために異なるCNNを実験しました。
+
+　[The LiDAR Subnetwork](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#the-lidar-subnetwork)   
+
+ 以前の画像サブネットワークと同様に、我々は何千ものLiDARデータインスタンスを使用し、それらをジョイスティック値とマッチングさせました。 再び、出力はジョイスティックの値であると考えられていました。 使用するネットワークは主に3層の1次元CNNで、密度の高い層が1つのジョイスティック出力に収束します。
+
 　[Concatenation](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#concatenation)  
+
+別のデータセットを使用して、これらのジョイスティックの出力値（LiDARとImageの両方）を最終的なネットワーク上で連結しました。 私たちは、各サブネットワークがわずかにオフになっていることを知っていました。そうでなければ、1つの大きなネットワークで両方のタイプの入力を一緒に使用するのは難しいです。 このように、ニューラルネットワークを作成し、サブネットワークを通る別々の訓練データセットに基づいて重力を基本的に作り、ライダーと画像を介して想定されるジョイスティック値の入力を作成し、次に単一のジョイスティック出力を与える。 ネットワークはシンプルで、いくつかの高密度レイヤで構成されています。
+
 　[Getting Data](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#getting-data)  
+
+データ収集ブランチには、イメージをキャプチャし、イメージタイムスタンプをテキストファイルに記録するツールと、タイムスタンプでフォーマットされたジョイスティックからデータを取得するツールがあることがわかります。 LiDARデータは、ほぼ同じ方法でキャプチャされます。 この方法では、周りを回るだけで何千ものデータインスタンスを取得できます。
+
    [Issues](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#issues)  
+
+通常、アクセスできないGPUに関連しています。 適切なNVIDIAドライバがインストールされていることを確認してください。 また、.h5ファイルが正しく保存されていることを確認してください。
