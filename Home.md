@@ -43,7 +43,7 @@ Pythonで作成したカスタムの再帰的なバックトラックを使っ�
 
 * DonkeyCarのKerasとSteerNetの使い方をチェックしてください。  
 [https://github.com/fchollet/keras](https://github.com/fchollet/keras)   
-[kaiyuryozin/jetson-inference](https://wroscoe.github.io/keras-lane-following-autopilot.html)  
+[https://wroscoe.github.io/keras-lane-following-autopilot.html](https://wroscoe.github.io/keras-lane-following-autopilot.html)  
 
 * インストールと設定に関するすべてのことについてJetsonHacksをチェックしてください。  
 [http://www.jetsonhacks.com/](http://www.jetsonhacks.com/)  
