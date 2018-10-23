@@ -1,23 +1,22 @@
 Welcome to the Formula1Epoch wiki!
 # [HOME](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki)
 * [HOME](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki)  
- [Introduction]()  
- [Project Summary]()  
- [Table of Contents]()  
-
-* Quickstart
-　　Start auto mode
-* Data
-　Data Collection
-　Our Data
-* Helpful Tools and Tips
-　Problems we faced
-　Common problems & fixes
-　Code snippets
-* Networks & Systems
-　PeopleNet
-　SteerNet
-　Navigation
+ 　[Introduction]()  
+ 　[Project Summary]()  
+ 　[Table of Contents]()  
+* [Quickstart]()  
+　　[Start auto mode]()  
+* [Data]()  
+　　[Data Collection]()  
+　　[Our Data]()  
+* [Helpful Tools and Tips]()  
+　　[Problems we faced]()  
+　　[Common problems & fixes]()  
+　　[Code snippets]()  
+* [Networks & Systems]()  
+　　[PeopleNet]()  
+　　[SteerNet]()  
+　　[Navigation]()  
 
 ![](https://camo.githubusercontent.com/6ebe7ff1705d94d146142f2c4c6af4d0bb170014/68747470733a2f2f617567757374743139382e6769746875622e696f2f627773692d7265706f72742f6173736574732f696d672f726163656361725f68617264776172652e706e67)
 
