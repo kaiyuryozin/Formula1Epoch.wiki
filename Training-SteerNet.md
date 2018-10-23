@@ -7,7 +7,7 @@ binTrain Branch、または適切なファイルを持っているGPUサーバ�
 
 1. [Training file structure](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Training-SteerNet#training-file-structure)  
    1. [Post-training](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Training-SteerNet#post-training)  
-   1. [Training for the first time]()  
+   1. [Training for the first time](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Training-SteerNet#training-for-the-first-time)  
    1. [Second collection of data and training concatNet]()  
    1. [Running all the training files]()  
 1. [Transfer learning]()  
