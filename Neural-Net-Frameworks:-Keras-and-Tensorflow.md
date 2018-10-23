@@ -19,7 +19,8 @@ Kerasは、ユーザーフレンドリーなAPIとフレームワークであり
 
 　[Changing Keras Backend](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#changing-keras-backend)  
 
-Kerasバックエンドの変更
+Kerasバックエンドの変更  
+
 Keras設定ファイルは、$ HOME / .keras / keras.jsonにあります。 注：このファイルが存在しない場合は作成できます。 デフォルト設定ファイルは以下のようになります：
 ```
 {
