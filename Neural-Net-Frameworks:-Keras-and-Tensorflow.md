@@ -2,10 +2,19 @@
 
 [Keras](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Neural-Net-Frameworks%3A-Keras-and-Tensorflow/#keras)  
 　[Changing Keras Backend]()  
+
+このチュートリアルに従うことをお勧めします：https://syed-ahmed.gitbooks.io/nvidia-jetson-tx2-recipes/content/first-question.html、TX2については：https://github.com/jetsonhacks/ TX1用のinstallTensorFlowTX1。 あらかじめJetsonをどのように設定したかによっては時々起こるランダムなバグがたくさんあります。 通常、これらはシンボリックリンクの欠落や、Jetson内の適切なルートディレクトリからのファイルの欠落に関連しています。 これがうまくいかなければ、Theanoは常に素晴らしい選択肢です！ 実際、EpochはTensorflowインストール内のバグのためにTheanoバックエンドを使用しています。
+
 [Installation + Dependencies]()  
+
+私たちのネットワークは、DonkeyCar DIY racecarモデルのステアリングオートパイロットチュートリアルからインスピレーションを受けています。 彼らは単純な畳み込みニューラルネットワークを構築し、私たちは自分たちの仕事のためにインスピレーションを得ました。 私たちは、私たち自身の仕事のためにそれの背後にあるコンセプトを大きく変え、最終的なネットワークを作り出すために異なる出力を持つ異なるレイヤーを追加しました。 trainNewブランチでは、私たちが作成しテストしたすべてのネットワークを見つけることができます。
+
 　[Issues with Keras]()  
 　[Installation of Tensorflow]()  
 [Our Network in Keras]()  
+
+私たちのネットワークは、DonkeyCar DIY racecarモデルのステアリングオートパイロットチュートリアルからインスピレーションを受けています。 彼らは単純な畳み込みニューラルネットワークを構築し、私たちは自分たちの仕事のためにインスピレーションを得ました。 私たちは、私たち自身の仕事のためにそれの背後にあるコンセプトを大きく変え、最終的なネットワークを作り出すために異なる出力を持つ異なるレイヤーを追加しました。 trainNewブランチでは、私たちが作成しテストしたすべてのネットワークを見つけることができます。
+
 [SteerNet]()  
 　[The Image Subnetwork]()  
 　[The LiDAR Subnetwork]()  
