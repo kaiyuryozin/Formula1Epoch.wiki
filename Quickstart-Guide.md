@@ -22,9 +22,24 @@
 * 一番下までスクロールして、行を探します。`ROS_IP =`
 * 以前に保存したIPと等号の後にIPを置き換えます。
 
-  ## [Step Two: Change the driving mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-two-change-the-driving-mode)  
+  ## [Step Two: Change the driving mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-two-change-the-driving-mode) 
+
+* コンソールで`gedit ~/racecar-ws/src/racecar/racecar/scripts/joy_teleop.pyと入力します。
+
+* 行222にスクロールします。行には、「drivemode:ドライブモード」という変数が定義されています。 ドライブするモードに応じて、定義されている番号を変更します。
+
+`drivemode = 0`は自律モードにします。
+`drivemode = 1`はteleopモードになります。 このモードは、データを収集したり、楽しんだりするために必要なものです。
+
   ## [Step Three: Restart your Jetson](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-three-restart-your-jetson)  
+
+Jetsonを再起動します。
+sashing .bashrcが機能しないので、再起動するまで変更内容が反映されません。
+
   ## [Step Four: Connect on your controller](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-four-connect-on-your-controller)  
+
+コントローラを接続するには、最上部のLogitechボタンを押します。 あなたの車を始めるたびにこれを行う
+
 
 # [Autonomous mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#data-collection-mode)  
 
