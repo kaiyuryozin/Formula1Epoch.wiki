@@ -5,7 +5,7 @@
   * [Step Two: Change the driving mode]()  
   * [Step Three: Restart your Jetson]()  
   * [Step Four: Connect on your controller]()  
-* [Autonomous mode]()  
+* [Autonomous mode](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Quickstart-Guide#autonomous-mode)  
 * [Data collection mode]()  
 * [Troubleshooting]()  
 
