@@ -37,15 +37,15 @@ Pythonで作成したカスタムの再帰的なバックトラックを使っ�
 私たちのSteerNetは、適切な時にロボットを回転させます.Tensorflowバックエンドの上に構築されたユーザーフレンドリーなニューラルネットワークトレーニングライブラリであるKerasを使用して、Pythonで別のプロセスを実行します。 画像とLiDAR入力とステアリングを制御するためのジョイスティック出力からなるトレーニングデータを使用してGPUサーバ上でトレーニングを行います。 我々はトレーニングのために約4万のトレーニングサンプルを取得しようとしています。
 
 ## 開始する
-* Dusty-NV、jetson-inference、2日間のデモ、作成する可能性のあるモデルの展開をご覧ください。
-[https://github.com/dusty-nv/jetson-inference](https://github.com/dusty-nv/jetson-inference)
+* Dusty-NV、jetson-inference、2日間のデモ、作成する可能性のあるモデルの展開をご覧ください。  
+[https://github.com/dusty-nv/jetson-inference](https://github.com/dusty-nv/jetson-inference)  
 
-* DonkeyCarのKerasとSteerNetの使い方をチェックしてください
-[https://github.com/fchollet/keras](https://github.com/fchollet/keras)  
-[https://wroscoe.github.io/keras-lane-following-autopilot.html](https://wroscoe.github.io/keras-lane-following-autopilot.html)
+* DonkeyCarのKerasとSteerNetの使い方をチェックしてください。  
+[https://github.com/fchollet/keras](https://github.com/fchollet/keras)   
+[https://wroscoe.github.io/keras-lane-following-autopilot.html](https://wroscoe.github.io/keras-lane-following-autopilot.html)  
 
-* インストールと設定に関するすべてのことについてJetsonHacksをチェックしてください
-[http://www.jetsonhacks.com/](http://www.jetsonhacks.com/)
-[http://www.github.com/jetsonhacks](http://www.github.com/jetsonhacks)
+* インストールと設定に関するすべてのことについてJetsonHacksをチェックしてください。  
+[http://www.jetsonhacks.com/](http://www.jetsonhacks.com/)  
+[http://www.github.com/jetsonhacks](http://www.github.com/jetsonhacks)  
 
 * 最後に、あなたが必要とする基本的なガイダンスや欠落していることがあれば、問題を投稿してください！
