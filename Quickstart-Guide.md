@@ -2,7 +2,7 @@
 
 * [Configuration]()  
   * [Step One: Configure ROS to your IP](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Quickstart-Guide/_edit#configuration)  
-  * [Step Two: Change the driving mode]()  
+  * [Step Two: Change the driving mode](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Quickstart-Guide#step-one-configure-ros-to-your-ip)  
   * [Step Three: Restart your Jetson]()  
   * [Step Four: Connect on your controller]()  
 * [Autonomous mode](https://github.com/kaiyuryozin/Formula1Epoch/wiki/Quickstart-Guide#autonomous-mode)  
