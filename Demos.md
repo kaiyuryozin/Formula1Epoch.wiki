@@ -16,13 +16,14 @@ SteerNetは、画像データを評価するためのものとLIDARデータを�
 
 デモには、次の構造のデータセットが含まれています。
 
-* Data/
- * Images/
-  * 0.png
-  * 1.png
-...
- * LidarData.txt
- * timestamps.txt
+* Data/  
+  * Images/  
+    * 0.png  
+    * 1.png  
+...  
+  * LidarData.txt  
+  * timestamps.txt    
+
 各画像には対応するジョイスティック値とLIDARがあります。
 
 メモこのプロジェクトを実行する前に、システム要件の依存関係を参照してください。 注意
