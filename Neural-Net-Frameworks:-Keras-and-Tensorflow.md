@@ -33,7 +33,15 @@ Keras設定ファイルは、$ HOME / .keras / keras.jsonにあります。 注�
 バックエンドを変更することで、TensorflowとTheanoを切り替えることができます。
 
 [Installation + Dependencies](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#installation--dependencies)  
+
+最後に、Jetsonに簡単にインストールできるライブラリ！ いいえ、真剣に、シンプルな「pip install keras」がトリックです！ Kerasは、Scanoと一緒にTheanoライブラリをネイティブにインストールします。これにより、すぐにKerasでコーディングすることが容易になります。 TensorflowでJetson GPUを実行するには、コードを実行するだけで簡単です！ しかし、Theanoでは、GPUを正しく動作させるために単純なフラグを渡す必要があります。
+
 　[Issues with Keras](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#issues-with-keras)  
+
+場合によっては、Scipyがバージョン0.19.0のコンパイルエラーを表示することがあります。 その場合は、Scipyのインストールキャッシュを削除し、Scipyの古いバージョンをあらかじめ0.17.0または0.14.0のようにインストールしてください。
+
+フラグを間違って呼び出さない限り、Theanoはエラーを起こすべきではありません。 「このバージョンのcudaは非難されていますが、それに注意を払わない」という警告が表示されます。
+
 　[Installation of Tensorflow](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#installation-of-tensorflow)  
 [Our Network in Keras](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#our-network-in-keras)  
 [SteerNet](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Neural-Net-Frameworks:-Keras-and-Tensorflow#steernet)  
