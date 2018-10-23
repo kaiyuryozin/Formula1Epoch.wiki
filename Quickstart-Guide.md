@@ -27,4 +27,23 @@
   ## [Step Four: Connect on your controller](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#step-four-connect-on-your-controller)  
 # [Autonomous mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#data-collection-mode)  
 # [Data collection mode](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#data-collection-mode)  
+
+車の設定（「Configuration:設定」を参照）
+
+`cd Formula1Epoch/datacollectionCD`を`Formula1Epoch/datacollection`ディレクトリに移動します。Formula1Epoch/datacollection
+
+`./collectdata`コマンドを実行します。 移動を開始するまでに最大2分かかることがあります。 エラー** **が表示され、それらは問題ありません。 数分間何も起こらない場合は、「Troubleshooting:トラブルシューティング」を参照してください。
+
+車の動きが始まると、すべての電線を外し、地上に置き、動かします。 キャプチャデータボタンへのデフォルトのバインディングは、パッド上のdボタンです。
+
+収集が完了したら、収集したデータは`~/Formula1Epoch/datacollection`にあります：
+
+ジョイデータは "joydata.txt"にあります
+
+カメラデータはフォルダ「camera」にあります：
+`timestamp.txt`にはイメージのタイムスタンプが含まれています
+"images"フォルダには、すべてのキャプチャされた画像が含まれています
+
+Lidarのデータは "lidar.txt"のフォルダ "lidar"にあります。
+
 # [Troubleshooting](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart#troubleshooting)  
