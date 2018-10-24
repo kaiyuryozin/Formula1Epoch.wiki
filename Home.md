@@ -1,4 +1,7 @@
-Welcome to the Formula1Epoch wiki!
+[Welcome to the Formula1Epoch wiki](https://github.com/NVIDIA-Jetson/Formula1Epoch)
+
+![](https://camo.githubusercontent.com/6ebe7ff1705d94d146142f2c4c6af4d0bb170014/68747470733a2f2f617567757374743139382e6769746875622e696f2f627773692d7265706f72742f6173736574732f696d672f726163656361725f68617264776172652e706e67)
+
 # [HOME](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki)
 * [HOME](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki)  
  　[Introduction]()  
@@ -17,8 +20,6 @@ Welcome to the Formula1Epoch wiki!
 　　[PeopleNet]()  
 　　[SteerNet]()  
 　　[Navigation]()  
-
-![](https://camo.githubusercontent.com/6ebe7ff1705d94d146142f2c4c6af4d0bb170014/68747470733a2f2f617567757374743139382e6769746875622e696f2f627773692d7265706f72742f6173736574732f696d672f726163656361725f68617264776172652e706e67)
 
 ## ソフトウェア要件
 
